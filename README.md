@@ -10,9 +10,8 @@ Aqui estão alguns cursos que concluí durante minha jornada de aprendizado em t
   - Ameaças cibernéticas e vulnerabilidades
   - Boas práticas de proteção de dados
 
-📄 [Ver certificado](https://1drv.ms/f/c/3462ba96905cbca9/IgBbJZ6R8o3FTq3Pju1W-VChATfQhXBfKO7fgOrczD4u-vQ?e=zp6An0)
+📄 [Ver certificado](https://1drv.ms/b/c/3462ba96905cbca9/IQDhTfQnha72Q4djHm4xTzqNAVzYGOQZF335aI6bEoqk4W8?e=k1MGVL)
 
----
 
 ## 💻 Introdução à Programação Orientada a Objetos
 - 🧠 Aprendizados:
@@ -29,7 +28,7 @@ Aqui estão alguns cursos que concluí durante minha jornada de aprendizado em t
   - Funcionamento básico de hardware
   - Montagem e manutenção
 
-📄 [Ver certificado](https://1drv.ms/b/c/3462ba96905cbca9/IQA74JJ35hQJQaJcjGAkEB1EASwGTYZu_hGiA_2hpTzfMhY?e=zGMqeT)
+📄 [Ver certificado](https://1drv.ms/b/c/3462ba96905cbca9/IQB6x-NY1PwrTL0L3l2FhI09ATTcjGRwqXiJoByVoSMfbao?e=zDGNLZ)
 
 ---
 
@@ -39,7 +38,7 @@ Aqui estão alguns cursos que concluí durante minha jornada de aprendizado em t
   - Comunicação persuasiva
   - Tomada de decisão
 
-📄 [Ver certificado](https://1drv.ms/b/c/3462ba96905cbca9/IQCzHkMB1Lo1RIIbgd_6FjBEAXhdUjmYAGR6WCoM9qofkeU?e=mCXLQP)
+📄 [Ver certificado](https://1drv.ms/b/c/3462ba96905cbca9/IQA74JJ35hQJQaJcjGAkEB1EASwGTYZu_hGiA_2hpTzfMhY?e=zGMqeT)
 
 ---
 
@@ -49,7 +48,7 @@ Aqui estão alguns cursos que concluí durante minha jornada de aprendizado em t
   - Inteligência emocional
   - Relacionamento interpessoal
 
-📄 [Ver certificado](https://1drv.ms/b/c/3462ba96905cbca9/IQCzHkMB1Lo1RIIbgd_6FjBEAZ9gfy3bZ46zMRLZgD0S-qE?e=c1wBCz)
+📄 [Ver certificado](https://1drv.ms/b/c/3462ba96905cbca9/IQCzHkMB1Lo1RIIbgd_6FjBEAXhdUjmYAGR6WCoM9qofkeU?e=mCXLQP)
 
 ---
 
